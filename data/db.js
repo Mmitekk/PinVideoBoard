@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-11-24T21:35:18.542Z",
+  "updatedAt": "2026-11-30T08:39:48.439Z",
   "boards": [
     {
       "id": "b-main",
@@ -319,6 +319,20 @@ window.__PVB_DATA = {
           "tags": [],
           "note": "",
           "duration": 646
+        },
+        {
+          "id": "tmx30ox5ijrh9u",
+          "addedAt": "2026-11-30T08:39:48.438Z",
+          "columnId": "cmwrq4rzicgzex",
+          "url": "https://www.youtube.com/watch?v=BPE-nSWOwvI&list=WL&index=3&pp=iAQBsAgC",
+          "provider": "youtube",
+          "vid": "BPE-nSWOwvI",
+          "vk": null,
+          "title": "Is ChatGPT Astra 6.2 Worth the Hype? (Honest First Look)",
+          "thumb": "https://i.ytimg.com/vi/BPE-nSWOwvI/hqdefault.jpg",
+          "duration": 502,
+          "tags": [],
+          "note": ""
         }
       ]
     },
