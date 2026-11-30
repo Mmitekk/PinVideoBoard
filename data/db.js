@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-11-30T08:39:48.439Z",
+  "updatedAt": "2026-11-30T19:22:41.091Z",
   "boards": [
     {
       "id": "b-main",
@@ -331,6 +331,20 @@ window.__PVB_DATA = {
           "title": "Is ChatGPT Astra 6.2 Worth the Hype? (Honest First Look)",
           "thumb": "https://i.ytimg.com/vi/BPE-nSWOwvI/hqdefault.jpg",
           "duration": 502,
+          "tags": [],
+          "note": ""
+        },
+        {
+          "id": "tmx3nno03flwy2",
+          "addedAt": "2026-11-30T19:22:41.091Z",
+          "columnId": "cmwrq4rzicgzex",
+          "url": "https://www.youtube.com/watch?v=a-oYATKpd7c",
+          "provider": "youtube",
+          "vid": "a-oYATKpd7c",
+          "vk": null,
+          "title": "Recreating Resident Evil 9 Environment in Unreal Engine 5 | Full Breakdown & Lighting Setup",
+          "thumb": "https://i.ytimg.com/vi/a-oYATKpd7c/hqdefault.jpg",
+          "duration": 4434,
           "tags": [],
           "note": ""
         }
