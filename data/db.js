@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-11-30T19:22:41.091Z",
+  "updatedAt": "2026-12-06T15:50:30.790Z",
   "boards": [
     {
       "id": "b-main",
@@ -3429,6 +3429,20 @@ window.__PVB_DATA = {
           "title": "https://www.youtube.com/watch?v=zd7DCFBLCcc",
           "thumb": "https://i.ytimg.com/vi/zd7DCFBLCcc/maxresdefault.jpg",
           "duration": 8791,
+          "tags": [],
+          "note": ""
+        },
+        {
+          "id": "tmxc0px8lj5fr5",
+          "addedAt": "2026-12-06T15:50:30.789Z",
+          "columnId": "cmwrr58y42zaij",
+          "url": "https://www.youtube.com/watch?v=eD_4nV2sVwM",
+          "provider": "youtube",
+          "vid": "eD_4nV2sVwM",
+          "vk": null,
+          "title": "Getting Started with Mesh Terrain in UE 5.8 | Epic Games Education Webinar",
+          "thumb": "https://i.ytimg.com/vi/eD_4nV2sVwM/hqdefault.jpg",
+          "duration": 3539,
           "tags": [],
           "note": ""
         }
