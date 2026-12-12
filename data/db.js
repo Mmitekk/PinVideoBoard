@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-12T17:40:28.051Z",
+  "updatedAt": "2026-12-12T18:38:20.344Z",
   "boards": [
     {
       "id": "b-main",
@@ -63,6 +63,20 @@ window.__PVB_DATA = {
           "title": "What Is Unreal Canvas?",
           "thumb": "https://i.ytimg.com/vi/ct6OWEKxANQ/hqdefault.jpg",
           "duration": 153,
+          "tags": [],
+          "note": ""
+        },
+        {
+          "id": "tmxkrcuyg0mgcf",
+          "addedAt": "2026-12-12T18:38:20.344Z",
+          "columnId": "c-later",
+          "url": "https://www.youtube.com/watch?v=3RhNOIxbehg",
+          "provider": "youtube",
+          "vid": "3RhNOIxbehg",
+          "vk": null,
+          "title": "An Introduction to Unreal Canvas in UE 5.9",
+          "thumb": "https://i.ytimg.com/vi/3RhNOIxbehg/hqdefault.jpg",
+          "duration": 260,
           "tags": [],
           "note": ""
         }
