@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-13T14:02:42.649Z",
+  "updatedAt": "2026-12-13T14:27:51.012Z",
   "boards": [
     {
       "id": "b-main",
@@ -3541,20 +3541,6 @@ window.__PVB_DATA = {
           "title": "Getting Started with Mesh Terrain in UE 5.8 | Epic Games Education Webinar",
           "thumb": "https://i.ytimg.com/vi/eD_4nV2sVwM/hqdefault.jpg",
           "duration": 3539,
-          "tags": [],
-          "note": ""
-        },
-        {
-          "id": "tmxkoqky1ouc7t",
-          "addedAt": "2026-12-12T17:25:01.705Z",
-          "columnId": "cmwrr58y42zaij",
-          "url": "https://www.youtube.com/watch?v=VsIk_FBVLTU",
-          "provider": "youtube",
-          "vid": "VsIk_FBVLTU",
-          "vk": null,
-          "title": "Generating Images Using Unreal Canvas in UE 5.9",
-          "thumb": "https://i.ytimg.com/vi/VsIk_FBVLTU/hqdefault.jpg",
-          "duration": 368,
           "tags": [],
           "note": ""
         }
