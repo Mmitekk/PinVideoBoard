@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-16T18:52:42.648Z",
+  "updatedAt": "2026-12-16T18:58:43.202Z",
   "boards": [
     {
       "id": "b-main",
@@ -37,20 +37,6 @@ window.__PVB_DATA = {
           "tags": [],
           "note": "",
           "duration": 3287
-        },
-        {
-          "id": "tmxkrcuyg0mgcf",
-          "addedAt": "2026-12-12T18:38:20.344Z",
-          "columnId": "c-later",
-          "url": "https://www.youtube.com/watch?v=3RhNOIxbehg",
-          "provider": "youtube",
-          "vid": "3RhNOIxbehg",
-          "vk": null,
-          "title": "An Introduction to Unreal Canvas in UE 5.9",
-          "thumb": "https://i.ytimg.com/vi/3RhNOIxbehg/hqdefault.jpg",
-          "duration": 260,
-          "tags": [],
-          "note": ""
         },
         {
           "id": "tmxks3366m8qhf",
