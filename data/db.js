@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-16T14:54:55.350Z",
+  "updatedAt": "2026-12-16T18:52:42.648Z",
   "boards": [
     {
       "id": "b-main",
@@ -37,20 +37,6 @@ window.__PVB_DATA = {
           "tags": [],
           "note": "",
           "duration": 3287
-        },
-        {
-          "id": "tmxkosvfpf5h3i",
-          "addedAt": "2026-12-12T17:26:48.613Z",
-          "columnId": "c-later",
-          "url": "https://www.youtube.com/watch?v=e5yClgzJplI",
-          "provider": "youtube",
-          "vid": "e5yClgzJplI",
-          "vk": null,
-          "title": "Generating Videos Using Unreal Canvas in UE 5.9",
-          "thumb": "https://i.ytimg.com/vi/e5yClgzJplI/hqdefault.jpg",
-          "duration": 340,
-          "tags": [],
-          "note": ""
         },
         {
           "id": "tmxkrcuyg0mgcf",
