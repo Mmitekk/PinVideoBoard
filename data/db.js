@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-16T19:05:25.272Z",
+  "updatedAt": "2026-12-16T20:41:35.770Z",
   "boards": [
     {
       "id": "b-main",
@@ -3499,20 +3499,6 @@ window.__PVB_DATA = {
           "title": "Getting Started with Mesh Terrain in UE 5.8 | Epic Games Education Webinar",
           "thumb": "https://i.ytimg.com/vi/eD_4nV2sVwM/hqdefault.jpg",
           "duration": 3539,
-          "tags": [],
-          "note": ""
-        },
-        {
-          "id": "tmxp48xnhnsu1e",
-          "addedAt": "2026-12-15T19:50:16.925Z",
-          "columnId": "cmwrr58y42zaij",
-          "url": "https://www.youtube.com/watch?v=aP0Ec34x4QE",
-          "provider": "youtube",
-          "vid": "aP0Ec34x4QE",
-          "vk": null,
-          "title": "Creating a Character Sheet with Unreal Canvas in UE 5.9",
-          "thumb": "https://i.ytimg.com/vi/aP0Ec34x4QE/hqdefault.jpg",
-          "duration": 374,
           "tags": [],
           "note": ""
         }
