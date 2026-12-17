@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T14:31:41.729Z",
+  "updatedAt": "2026-12-17T15:37:47.406Z",
   "boards": [
     {
       "id": "b-main",
@@ -3539,6 +3539,20 @@ window.__PVB_DATA = {
           "tags": [],
           "note": "",
           "duration": 555
+        },
+        {
+          "id": "tmxrq3xjhsfibn",
+          "addedAt": "2026-12-17T15:37:47.405Z",
+          "columnId": "cmws5orkfqs9cd",
+          "url": "https://www.youtube.com/watch?v=8X5eHksq9NM&pp=ugUEEgJydQ%3D%3D",
+          "provider": "youtube",
+          "vid": "8X5eHksq9NM",
+          "vk": null,
+          "title": "Как в AAA-играх: пролезание через узкие проходы в Unreal Engine 5",
+          "thumb": "https://i.ytimg.com/vi/8X5eHksq9NM/hqdefault.jpg",
+          "duration": 1669,
+          "tags": [],
+          "note": ""
         }
       ]
     }
