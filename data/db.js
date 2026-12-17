@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-16T20:41:35.770Z",
+  "updatedAt": "2026-12-17T14:21:30.359Z",
   "boards": [
     {
       "id": "b-main",
@@ -345,20 +345,6 @@ window.__PVB_DATA = {
           "title": "Recreating Resident Evil 9 Environment in Unreal Engine 5 | Full Breakdown & Lighting Setup",
           "thumb": "https://i.ytimg.com/vi/a-oYATKpd7c/hqdefault.jpg",
           "duration": 4434,
-          "tags": [],
-          "note": ""
-        },
-        {
-          "id": "tmxlwy921fvqve",
-          "addedAt": "2026-12-13T14:02:42.649Z",
-          "columnId": "cmwrq4rzicgzex",
-          "url": "https://www.youtube.com/watch?v=SIwSZn8RBgs",
-          "provider": "youtube",
-          "vid": "SIwSZn8RBgs",
-          "vk": null,
-          "title": "How to Make 3D Environments with AI for Unreal and Blender",
-          "thumb": "https://i.ytimg.com/vi/SIwSZn8RBgs/hqdefault.jpg",
-          "duration": 0,
           "tags": [],
           "note": ""
         }
