@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T14:30:24.835Z",
+  "updatedAt": "2026-12-17T14:31:41.729Z",
   "boards": [
     {
       "id": "b-main",
@@ -221,20 +221,6 @@ window.__PVB_DATA = {
           ],
           "note": "",
           "addedAt": "2026-11-22T11:07:00.000Z"
-        },
-        {
-          "id": "tmwsycrtdi6g41",
-          "addedAt": "2026-11-23T07:36:40.657Z",
-          "columnId": "cmwrq4rzicgzex",
-          "url": "https://www.youtube.com/watch?v=fSzGqPRBvOQ&list=WL&index=18&pp=iAQBsAgC",
-          "provider": "youtube",
-          "vid": "fSzGqPRBvOQ",
-          "vk": null,
-          "title": "YOU’RE SLEEPING on Unreal Engine’s Secret Asset!",
-          "thumb": "https://i.ytimg.com/vi/fSzGqPRBvOQ/hqdefault.jpg",
-          "tags": [],
-          "note": "",
-          "duration": 515
         },
         {
           "id": "tmws5n39u60cna",
