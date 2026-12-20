@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T15:37:47.406Z",
+  "updatedAt": "2026-12-20T05:42:03.524Z",
   "boards": [
     {
       "id": "b-main",
@@ -120,22 +120,6 @@ window.__PVB_DATA = {
           "title": "How To Have Random Idle Animations In Unreal Engine 5",
           "thumb": "https://i.ytimg.com/vi/vDL-TuJGZMI/hqdefault.jpg",
           "duration": 395,
-          "tags": [
-            "pinterest"
-          ],
-          "note": "",
-          "addedAt": "2026-11-22T11:07:00.000Z"
-        },
-        {
-          "id": "t-pine1_AfqPShw7ANInS3OR8H1GgJ-Wx2LcJo4NhbmSMmi8Nt2qSUMMQlxG",
-          "columnId": "cmwrq4rzicgzex",
-          "url": "https://www.youtube.com/watch?v=nDlMBCO8Np8",
-          "provider": "youtube",
-          "vid": "nDlMBCO8Np8",
-          "vk": null,
-          "title": "Free Text to Animation with only 8GB VRAM in ComfyUI",
-          "thumb": "https://i.ytimg.com/vi/nDlMBCO8Np8/hqdefault.jpg",
-          "duration": 731,
           "tags": [
             "pinterest"
           ],
