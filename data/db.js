@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-20T14:44:39.885Z",
+  "updatedAt": "2026-12-20T14:50:55.024Z",
   "boards": [
     {
       "id": "b-main",
@@ -375,22 +375,6 @@ window.__PVB_DATA = {
           ],
           "note": "undefined",
           "addedAt": "2026-11-22T11:26:41.917Z"
-        },
-        {
-          "id": "t-pin190699365469361460",
-          "columnId": "cmwrqpaq2as96c",
-          "url": "https://www.youtube.com/watch?v=_qrvJ1FU4sU",
-          "provider": "youtube",
-          "vid": "_qrvJ1FU4sU",
-          "vk": null,
-          "title": "Live Unreal Engine Support & Q&A",
-          "thumb": "https://i.ytimg.com/vi/_qrvJ1FU4sU/hqdefault.jpg",
-          "duration": 4425,
-          "tags": [
-            "pinterest"
-          ],
-          "note": "undefined",
-          "addedAt": "2026-11-22T11:26:42.034Z"
         },
         {
           "id": "t-pin190699365469313387",
