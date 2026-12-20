@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-20T05:42:03.524Z",
+  "updatedAt": "2026-12-20T13:05:35.901Z",
   "boards": [
     {
       "id": "b-main",
@@ -3441,6 +3441,20 @@ window.__PVB_DATA = {
           "title": "Getting Started with Mesh Terrain in UE 5.8 | Epic Games Education Webinar",
           "thumb": "https://i.ytimg.com/vi/eD_4nV2sVwM/hqdefault.jpg",
           "duration": 3539,
+          "tags": [],
+          "note": ""
+        },
+        {
+          "id": "tmxvuzrmlu37nl",
+          "addedAt": "2026-12-20T13:05:35.901Z",
+          "columnId": "cmwrr58y42zaij",
+          "url": "https://www.youtube.com/watch?v=HWGwg49i6Vk",
+          "provider": "youtube",
+          "vid": "HWGwg49i6Vk",
+          "vk": null,
+          "title": "Creating a 3D Model with Unreal Canvas in UE 5.9",
+          "thumb": "https://i.ytimg.com/vi/HWGwg49i6Vk/hqdefault.jpg",
+          "duration": 286,
           "tags": [],
           "note": ""
         }
