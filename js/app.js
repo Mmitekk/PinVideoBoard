@@ -335,8 +335,15 @@
   }
 
   function tabHTML(id, name, count) {
-    return '<button class="tab' + (state.board === id ? ' active' : '') + '" data-board="' + esc(id) + '">' +
+    var cls = 'tab' + (state.board === id ? ' active' : '');
+    var btn = '<button class="' + cls + '" data-board="' + esc(id) + '">' +
       esc(name) + ' <span class="count">' + count + '</span></button>';
+    if (id !== 'all' && GH.canEdit()) {
+      return '<span class="tab-wrap' + (state.board === id ? ' active' : '') + '">' + btn +
+        '<button class="tab-edit" data-board-edit="' + esc(id) + '" title="Переименовать или удалить доску" aria-label="Редактировать доску ' + esc(name) + '">✎</button>' +
+        '</span>';
+    }
+    return btn;
   }
 
   function buildFilterOptions() {
@@ -863,17 +870,23 @@
     showMenu(items, x, y);
   }
 
+  function showBoardMenu(boardId, x, y) {
+    var b = findBoard(boardId);
+    if (!b) return;
+    var items = [
+      { label: 'Переименовать доску', action: function () { openBoardModal(boardId); } },
+      '-',
+      { label: 'Удалить доску', danger: true, action: function () { deleteBoard(boardId); } }
+    ];
+    showMenu(items, x, y);
+  }
+
   function onBoardMenuClick(e) {
     var btn = e.target.closest('#kb-board-menu');
     if (!btn) return;
     e.stopPropagation(); // см. комментарий в onKanbanClick
     var rect = btn.getBoundingClientRect();
-    var items = [
-      { label: 'Переименовать доску', action: function () { openBoardModal(state.board); } },
-      '-',
-      { label: 'Удалить доску', danger: true, action: function () { deleteBoard(state.board); } }
-    ];
-    showMenu(items, rect.left, rect.bottom + 4);
+    showBoardMenu(state.board, rect.left, rect.bottom + 4);
   }
 
   function deleteColumn(boardId, colId) {
@@ -905,13 +918,24 @@
   function deleteBoard(boardId) {
     var b = findBoard(boardId);
     if (!b) return;
-    confirmDialog('Удалить доску «' + b.name + '» вместе с ' + (b.tiles || []).length + ' видео?')
+    var n = (b.tiles || []).length;
+    confirmDialog('Удалить доску «' + b.name + '» вместе с ' + n + ' видео?')
       .then(function (choice) {
         if (choice !== 'yes') return;
-        state.data.boards = boards().filter(function (x) { return x.id !== boardId; });
-        state.board = 'all';
+        var prevBoards = boards().slice();
+        var prevBoard = state.board;
+        state.data.boards = prevBoards.filter(function (x) { return x.id !== boardId; });
+        if (state.board === boardId) state.board = 'all';
         persist('удалена доска «' + b.name + '»').then(function (ok) {
-          if (ok) renderAll();
+          if (ok) {
+            renderAll();
+            toast('Доска «' + b.name + '» удалена');
+            return;
+          }
+          state.data.boards = prevBoards;
+          state.board = prevBoard;
+          renderAll();
+          toast('Удаление не сохранено — доска возвращена', 'err');
         });
       });
   }
@@ -1482,11 +1506,22 @@
     if (boardCtx.boardId) {
       var b = findBoard(boardCtx.boardId);
       if (!b) return;
+      if (b.name === name) { closeModal($('#board-modal')); return; }
+      var prevName = b.name;
       b.name = name;
-      persist('доска переименована в «' + name + '»').then(function (ok) {
-        if (ok) { closeModal($('#board-modal')); renderAll(); }
+      persist('доска «' + prevName + '» переименована в «' + name + '»').then(function (ok) {
+        if (ok) {
+          closeModal($('#board-modal'));
+          renderAll();
+          toast('Доска переименована в «' + name + '»');
+          return;
+        }
+        b.name = prevName;
+        renderAll();
       });
     } else {
+      var prevBoards = boards().slice();
+      var prevBoard = state.board;
       var nb = {
         id: uid('b'),
         name: name,
@@ -1494,14 +1529,18 @@
         columns: DEFAULT_COLUMNS.map(function (c) { return { id: uid('c'), name: c.name, color: c.color }; }),
         tiles: []
       };
-      state.data.boards = boards().concat([nb]);
+      state.data.boards = prevBoards.concat([nb]);
       state.board = nb.id;
       persist('доска «' + name + '»: создана').then(function (ok) {
         if (ok) {
           closeModal($('#board-modal'));
           renderAll();
           toast('Доска «' + name + '» создана');
+          return;
         }
+        state.data.boards = prevBoards;
+        state.board = prevBoard;
+        renderAll();
       });
     }
   }
@@ -1642,14 +1681,30 @@
   // ---------- события ----------
 
   function bindEvents() {
-    // вкладки досок (+ кнопка новой доски)
+    // вкладки досок (+ кнопка новой доски, редактирование/удаление)
     $('#tabs').addEventListener('click', function (e) {
+      var editBtn = e.target.closest('.tab-edit');
+      if (editBtn) {
+        e.stopPropagation();
+        openBoardModal(editBtn.getAttribute('data-board-edit'));
+        return;
+      }
       var add = e.target.closest('.tab-add');
       if (add) { openBoardModal(null); return; }
       var tab = e.target.closest('.tab');
       if (!tab) return;
       state.board = tab.getAttribute('data-board');
       renderAll();
+    });
+    $('#tabs').addEventListener('contextmenu', function (e) {
+      if (!GH.canEdit()) return;
+      var tab = e.target.closest('.tab');
+      if (!tab) return;
+      var id = tab.getAttribute('data-board');
+      if (!id || id === 'all') return;
+      e.preventDefault();
+      e.stopPropagation();
+      showBoardMenu(id, e.clientX, e.clientY);
     });
 
     // поиск
@@ -1801,6 +1856,9 @@
 
     // доска
     $('#board-save').addEventListener('click', onBoardSave);
+    $('#board-name').addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); onBoardSave(); }
+    });
     $('#board-delete').addEventListener('click', function () {
       closeModal($('#board-modal'));
       deleteBoard(boardCtx.boardId);
