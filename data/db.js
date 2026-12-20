@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-20T15:10:16.222Z",
+  "updatedAt": "2026-12-20T16:20:34.307Z",
   "boards": [
     {
       "id": "b-main",
@@ -2376,20 +2376,6 @@ window.__PVB_DATA = {
           "tags": [],
           "note": "",
           "duration": 2176
-        },
-        {
-          "id": "tmwv7r40do3ln0",
-          "addedAt": "2026-11-24T21:35:18.541Z",
-          "columnId": "cmwrr58y42zaij",
-          "url": "https://www.youtube.com/watch?v=zd7DCFBLCcc",
-          "provider": "youtube",
-          "vid": "zd7DCFBLCcc",
-          "vk": null,
-          "title": "https://www.youtube.com/watch?v=zd7DCFBLCcc",
-          "thumb": "https://i.ytimg.com/vi/zd7DCFBLCcc/maxresdefault.jpg",
-          "duration": 8791,
-          "tags": [],
-          "note": ""
         },
         {
           "id": "tmxc0px8lj5fr5",
