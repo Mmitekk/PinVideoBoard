@@ -1,6 +1,6 @@
 window.__PVB_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-20T15:01:09.396Z",
+  "updatedAt": "2026-12-20T15:07:30.355Z",
   "boards": [
     {
       "id": "b-main",
@@ -1301,20 +1301,6 @@ window.__PVB_DATA = {
           "title": "LIVE Unreal Engine Q&A | Unreal Engine & Game Dev Helpdesk",
           "thumb": "https://i.ytimg.com/vi/zb1ybDY4s-I/hqdefault.jpg",
           "duration": 7614,
-          "tags": [],
-          "note": ""
-        },
-        {
-          "id": "tmxp40viq7bxjm",
-          "addedAt": "2026-12-15T19:44:00.914Z",
-          "columnId": "cmwrqpaq2as96c",
-          "url": "https://www.youtube.com/watch?v=fyMnWCRaalc",
-          "provider": "youtube",
-          "vid": "fyMnWCRaalc",
-          "vk": null,
-          "title": "LIVE Unreal Engine Q&A | Unreal Engine & Game Dev Helpdesk",
-          "thumb": "https://i.ytimg.com/vi/fyMnWCRaalc/maxresdefault.jpg",
-          "duration": 0,
           "tags": [],
           "note": ""
         }
